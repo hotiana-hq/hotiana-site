@@ -3,213 +3,182 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HOTIANA Privacy</title>
-<meta name="description" content="What HOTIANA keeps on your phone, what leaves it, who receives it, how long it is kept and how to delete it.">
+<title>Hotiana Privacy Policy</title>
+What Hotiana keeps on your phone, what leaves it, who receives it, how long it is kept and how to delete it.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Manrope:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <div class="wrap">
-  <nav><a class="brand" href="/">HOTIANA</a><div class="links"><a href="/">Home</a><a href="/privacy/" aria-current="page">Privacy</a><a href="/support/">Support</a></div></nav>
+  <nav><a class="brand" href="/">Hotiana</a><div class="links"><a href="/">Home</a><a href="/privacy/" aria-current="page">Privacy</a><a href="/support/">Support</a></div></nav>
   <main class="policy">
-    <section>
-      <h1>Privacy policy</h1>
-      <p><a href="#hotiana-tv">HOTIANA TV privacy</a></p>
-      <p class="muted">Last updated 9 November 2026</p>
-    </section>
-
-    <section>
-      <h2>Who this policy covers</h2>
-      <p>This policy covers the Android app <strong>HOTIANA</strong> (<code>net.hotiana.companion</code>), published by <strong>16834981 Canada Inc.</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;). HOTIANA is a personal assistant for your phone. It works as an ordinary app, can optionally act as your home screen, keeps a private vault on your phone, and can connect the AI you already use (for example Claude, Gemini or ChatGPT) so that AI can carry out actions on your phone.</p>
-      <p>HOTIANA Vantage, a separate edition with an optional accessibility service, is not yet available on Google Play. We will add it to this policy before it becomes available.</p>
-    </section>
-
-    <section>
-      <h2>The short version</h2>
-      <ul>
-        <li><strong>Your vault stays on your phone.</strong> It is not synced to any cloud. HOTIANA turns off Android backup and device-to-device transfer for all of its data.</li>
-        <li><strong>Some things do leave your phone, only when you use a feature that needs it:</strong> signing in, connecting an outside AI to your phone (the bridge), cloud voice, web answers, weather, reporting an AI reply, your own computer, Home media and news, your own AI provider, and services you connect yourself. Each is described below with who receives it.</li>
-        <li><strong>Nothing from your vault is shared with an outside AI unless you approve that specific answer</strong> with your fingerprint, face or device PIN.</li>
-        <li><strong>You decide which outside AI can act on your phone, on which devices and with which permissions.</strong> You can see and revoke each one in <strong>Settings &rsaquo; Account &amp; connections &rsaquo; Connected services &rsaquo; Assistants with access</strong>.</li>
-        <li>We do not sell your data and do not use it for advertising or ad tracking.</li>
-        <li>You can <a href="/delete-account/">delete your account</a> in the app, on the web by signing in with Google, or by emailing <a href="mailto:privacy@hotiana.ca">privacy@hotiana.ca</a> from your account's email address.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>What stays on your phone</h2>
-      <div class="table-wrap"><table>
-        <thead><tr><th>What</th><th>Details</th></tr></thead>
-        <tbody>
-          <tr><td data-label="What"><strong>Vault</strong> (facts you ask HOTIANA to remember, documents you add, people it knows about)</td><td data-label="Details">Stored in the app's private storage on your phone. Not synced to any server. Excluded from Android cloud backup and device-to-device transfer.</td></tr>
-          <tr><td data-label="What"><strong>Conversations with the assistant</strong></td><td data-label="Details">Kept on your phone. Not synced to our servers.</td></tr>
-          <tr><td data-label="What"><strong>Sign-in session and connection tokens</strong></td><td data-label="Details">Stored encrypted on your phone.</td></tr>
-          <tr><td data-label="What"><strong>Settings and preferences</strong></td><td data-label="Details">Stored on your phone only.</td></tr>
-          <tr><td data-label="What"><strong>AI replies shared back to HOTIANA</strong></td><td data-label="Details">Kept on your phone, up to 20 outgoing previews and 50 replies per account.</td></tr>
-          <tr><td data-label="What"><strong>Action record</strong></td><td data-label="Details">Names, devices, times and outcomes of what connected AIs did on your phone. Never message text, request arguments, phone numbers or keys. Stored encrypted on the phone for 90 days, up to 10,000 actions, and excluded from backup and device transfer. You can view, export or delete it in <strong>Settings &rsaquo; Account &amp; connections &rsaquo; Connected services &rsaquo; Action record</strong>.</td></tr>
-          <tr><td data-label="What"><strong>Notifications</strong> (only if you grant notification access)</td><td data-label="Details">App name, sender, title, message text and available actions are read so HOTIANA can show, announce aloud on the phone, dismiss or reply to them. If you ask cloud voice or a connected AI about a notification, the words it reads go to that service. For apps you choose, HOTIANA keeps today's notifications in an encrypted history on the phone, up to 400. Older days are removed the next time the history is used. With cloud voice, notification information you ask it to read is sent to ElevenLabs; see <a href="#cloud-voice">Cloud voice</a>. If you turn on notifications on your linked computer, they are also shown there; see <a href="#computer">Your own computer</a>.</td></tr>
-          <tr><td data-label="What"><strong>On-device speech and assistant processing</strong></td><td data-label="Details">Routing and vault lookups run on the phone. HOTIANA can also run Google's Gemma language model entirely on the phone when its model file is present, with no cloud fallback. The Google Play edition does not download this model.</td></tr>
-        </tbody>
-      </table></div>
-      <p>Local storage does not mean HOTIANA never goes online. The next section says when data leaves your phone.</p>
-    </section>
-
-    <section>
-      <h2>What leaves your phone, and who receives it</h2>
-
-      <h3>1. Signing in (HOTIANA account)</h3>
-      <p>When you sign in with Google, the app sends HOTIANA's identity service a one-time Google sign-in token, a random installation ID and the app type. The service returns your account ID, name, email address and profile picture link, plus session tokens. When you enroll your phone for the bridge, the app also sends a device public key, a device name and the app version. <strong>This traffic uses HTTPS (TLS); the app refuses to talk to the identity service over anything else.</strong></p>
-      <p>Recipients: HOTIANA's identity service, operated by us on Google Cloud in Toronto, Canada (Cloud Run and a Firestore database in <code>northamerica-northeast2</code>), and Google for Google sign-in.</p>
-      <p>Google Cloud logs web requests to our services: the time, address requested, status, IP address and app identifier. Cloud Logging keeps these logs for 30 days. To limit repeated requests, the service also counts requests under keyed one-way codes of an IP address, installation ID, session or account. Counting windows range from 10 seconds to 24 hours; counters are kept for at most 24 hours.</p>
-
-      <h3 id="assistants">2. The bridge (connecting an outside AI to your phone)</h3>
-      <p>If you connect an AI such as Claude, Gemini or ChatGPT, that AI can ask your phone to perform actions from HOTIANA's published action list, for example reading the battery level, placing a call you confirm, or opening a screen. While HOTIANA is running, your phone keeps an outbound connection to HOTIANA's relay, which passes each request to the phone and each result back to the AI. In the Google Play edition it reconnects when the phone wakes or unlocks; Android may stop it in the background.</p>
-      <p>Before you allow access, a consent page shows the AI's name, your account, which phone and TVs it may use, and its permissions: connection and catalog (always included), open screens, run device actions, and share style dials.</p>
-      <ul>
-        <li><strong>What passes through the relay:</strong> your account and device identifiers, authorization tokens, the request, and its result (for example a battery percentage, whether a call was started, or the name and number of the person on an active call if the AI asked for call status).</li>
-        <li><strong>Relay location:</strong> Google Cloud Run, Toronto, Canada (<code>northamerica-northeast2</code>). <strong>This connection uses TLS.</strong></li>
-        <li><strong>What the relay keeps:</strong> requests and results are not stored. A receipt of each finished action is held in memory only while your phone stays connected, for at most 24 hours.</li>
-        <li><strong>What the relay logs:</strong> request metadata only: time, event, request ID, a one-way code of the phone or TV ID, status, duration and action name. These logs contain no request content or results. Google Cloud also keeps the web-request logs described above. Logs are kept for 30 days.</li>
-        <li><strong>Seeing and revoking access:</strong> open <strong>Settings &rsaquo; Account &amp; connections &rsaquo; Connected services &rsaquo; Assistants with access</strong>. It lists each AI, its devices and permissions, when you approved it and when it last renewed access. Tap <strong>Revoke</strong>, then confirm. A revoked AI's next action request is refused; device listings stop within a few seconds.</li>
-        <li>The connected AI provider receives the results and handles them under its own privacy policy. Revoking access stops future requests; it does not erase what that provider already holds. Use the provider's own controls for that.</li>
-      </ul>
-
-      <h3>3. Releasing vault information to an AI</h3>
-      <p>When a connected AI needs something from your vault, HOTIANA shows you the exact answer it would share. It is released only if you accept it <strong>and</strong> confirm with fresh device authentication (fingerprint, face or PIN). One approval releases one answer. If you decline or authentication fails, the answer stays on your phone. Once released, that answer is held by the AI provider under its policy.</p>
-
-      <h3 id="cloud-voice">4. Cloud voice (optional)</h3>
-      <p>If you choose cloud voice, your voice audio and conversation text go directly from your phone to <strong>ElevenLabs</strong> for speech and reply generation. HOTIANA's identity service only issues the short-lived credential for that session. The microphone is used only while a voice session is active, and Android shows its microphone indicator. You can also use an ElevenLabs key of your own, stored encrypted on the phone. ElevenLabs handles the data under its own policy.</p>
-      <p>When you ask cloud voice about notifications, the information it reads is sent to ElevenLabs. Asking what an app sent today returns at most 5 notifications, each shortened to 140 characters with numbers, addresses and links removed. Reading one notification returns its title and text, up to 400 characters. Message text is read only from apps you chose; a summary of what is waiting can name apps and senders beyond those chosen apps.</p>
-      <p>Private-information access is unlocked with your fingerprint, face or device PIN for the period you choose: 1 hour by default, or 15 minutes, 4 hours, 12 hours, or until the phone locks. Vault answers still need their own approval as described above.</p>
-
-      <h3>5. Services you connect yourself (MCP connections)</h3>
-      <p>You can connect HOTIANA to other online services. Before you sign in, HOTIANA shows which server it will connect to and what that server asks for. Data goes only to that server, for the calls you choose. When you disconnect, HOTIANA revokes the token and deletes it from your phone.</p>
-
-      <h3>Your own AI provider (optional)</h3>
-      <p>If you add your own OpenRouter key in <strong>Settings &rsaquo; Assistant &amp; voice &rsaquo; AI providers</strong>, questions you type go from your phone to <strong>OpenRouter</strong> and the maker of the model you chose, under their policies. Nothing from your vault is sent. Your key is stored encrypted on your phone. Remove the key to stop.</p>
-
-      <h3>6. Web answers and weather</h3>
-      <ul>
-        <li><strong>Web answers:</strong> when you are signed in and ask a general-knowledge question that needs the web, the question text (not your name or email) goes through HOTIANA's identity service to <strong>OpenAI's API with web search</strong>. We ask OpenAI not to store these requests. Questions containing an email address, web address, coordinates, phone number, street address or postal code are refused before anything is sent.</li>
-        <li><strong>Local weather:</strong> while Home is showing, your position, rounded to two decimal places (about 1 km), is sent to <strong>Open-Meteo</strong> to fetch the weather. No account or device identifier is sent. Updates occur at most once every 10 minutes after success, sooner after failure or if you tap to retry. &ldquo;Local weather&rdquo; is on by default and needs location permission; you can turn it off in Settings.</li>
-      </ul>
-
-      <h3>7. Google Play services</h3>
-      <p>HOTIANA uses Google Play services for Google sign-in. The Play edition does not start Firebase Cloud Messaging, does not use the Google Home APIs, and does not send crash reports. It does not request SMS or Call Log permissions, background location or the advertising ID permission.</p>
-
-      <h3 id="computer">8. Your own computer (optional)</h3>
-      <p>If you pair HOTIANA with your own computer, screen, audio, input, notifications you choose to show there, and files or text you choose to send travel directly between your phone and that computer over your Tailscale network, which encrypts them. They do not pass through HOTIANA's servers. Our identity service lists your linked computers and their network names. Every phone request is signed with a key kept in Android Keystore.</p>
-      <ul>
-        <li><strong>Desk:</strong> while a session is open, the computer's screen and sound come to the phone, and touches and typing go to the computer. <strong>Sync text clipboard</strong> is off by default and copies text both ways while focused. <strong>Use as PC microphone</strong> sends phone microphone audio to the computer when you choose it.</li>
-        <li><strong>Sign-in codes:</strong> sending a code requires a fresh fingerprint or face check. The code expires on the computer within 30 seconds.</li>
-        <li><strong>Call and message alerts:</strong> <strong>Share call and message alerts</strong> sends only the kind of alert, random IDs, times and sequence, with a 60-second expiry. No app name, caller, title or message text is sent this way.</li>
-        <li><strong>Show my notifications on this PC:</strong> for apps you choose, the app label, title (which may name the sender) and up to 600 characters of notification text are sent. Code-like, secret and call notifications are excluded. The computer keeps at most 60 per phone, in memory only, for up to 6 hours.</li>
-        <li><strong>Reply and dismiss from the PC:</strong> a separate switch lets the computer use the original app's notification actions, including while the phone is locked.</li>
-        <li><strong>Send text to PC:</strong> tapping the button reads the clipboard once and sends up to 3,072 bytes. Sensitive or code-like text is refused. The computer holds it for 2 minutes and never writes its clipboard automatically.</li>
-        <li><strong>Share &rsaquo; Send to PC:</strong> up to 20 files per send are saved in HOTIANA Transfers on your computer and stay until you delete them.</li>
-        <li><strong>Receive files and text:</strong> nothing is copied or saved until you tap it. Received files are checked with SHA-256 and saved to Download/Hotiana on the phone.</li>
-      </ul>
-
-      <h3>9. Reporting an AI reply</h3>
-      <p>If you report an AI reply and confirm sending it after a preview and a device check (fingerprint, face or PIN), HOTIANA sends our identity service the reply text (up to 20,000 characters), your chosen reason (offensive, harmful, wrong or other) and the app version. No account, name or email is attached. We keep reports for 30 days to review them, then they are deleted automatically. Check the preview because the reply text itself may contain personal information.</p>
-      <p>You can also keep a report on your phone without sending it, up to 50 per account while signed in. Account deletion cannot identify reports sent to us because they carry no account.</p>
-
-      <h3>10. Home media and news</h3>
-      <p>Home includes a YouTube panel and YouTube video and Google News widgets. Loading this content contacts the relevant provider, which handles the request under its own policy.</p>
-
-      <p><strong>About encryption:</strong> we state TLS only for the identity service and the bridge relay, and Tailscale encryption for your own computer. We do not claim that every connection in every feature is encrypted.</p>
-    </section>
-
-    <section id="recipients">
-      <h2>Who receives data</h2>
-      <p>Each recipient receives data when you use the feature described above.</p>
-      <div class="table-wrap"><table>
-        <thead><tr><th>Recipient</th><th>What for</th></tr></thead>
-        <tbody>
-          <tr><td data-label="Recipient"><strong>Google Cloud</strong> (Cloud Run, Firestore, Cloud Logging), on our behalf</td><td data-label="What for">Runs the identity service and bridge relay and stores account records and backups in Toronto; also handles AI reply reports and service logs.</td></tr>
-          <tr><td data-label="Recipient"><strong>Google</strong></td><td data-label="What for">Google sign-in, Google Play app delivery, and YouTube or Google News content on Home.</td></tr>
-          <tr><td data-label="Recipient"><strong>ElevenLabs</strong></td><td data-label="What for">Cloud voice audio, conversation text and replies.</td></tr>
-          <tr><td data-label="Recipient"><strong>OpenAI</strong></td><td data-label="What for">Web answers through its API with web search.</td></tr>
-          <tr><td data-label="Recipient"><strong>Open-Meteo</strong></td><td data-label="What for">Local weather.</td></tr>
-          <tr><td data-label="Recipient">The <strong>outside AI</strong> you connect (for example Anthropic for Claude, Google for Gemini, OpenAI for ChatGPT)</td><td data-label="What for">Requests, action results and vault answers you approve.</td></tr>
-          <tr><td data-label="Recipient"><strong>OpenRouter</strong> and the maker of the model you chose</td><td data-label="What for">Questions you type, if you add your own key.</td></tr>
-          <tr><td data-label="Recipient"><strong>Services you connect yourself</strong> (MCP servers)</td><td data-label="What for">The calls you choose.</td></tr>
-          <tr><td data-label="Recipient"><strong>Your own computer</strong>, using <strong>Tailscale</strong></td><td data-label="What for">Screen, audio, input, chosen notifications, files and text.</td></tr>
-        </tbody>
-      </table></div>
-    </section>
-
-    <section>
-      <h2>Permissions</h2>
-      <p>Android asks you before HOTIANA can use any of these. Microphone (voice), approximate location (weather), contacts and calendar (finding people and events you ask about), notification access (showing and replying to notifications), and phone (calls you start or answer) are all optional; the app keeps working without them. You can revoke any of them in Android settings.</p>
-    </section>
-
-    <section>
-      <h2>How long data is kept</h2>
-      <div class="table-wrap"><table>
-        <thead><tr><th>Data</th><th>Where</th><th>Kept for</th></tr></thead>
-        <tbody>
-          <tr><td data-label="Data">Vault, conversations, settings and tokens</td><td data-label="Where">Your phone</td><td data-label="Kept for">Until you delete them, clear the app's storage, or uninstall.</td></tr>
-          <tr><td data-label="Data">Action record</td><td data-label="Where">Your phone</td><td data-label="Kept for">90 days, up to 10,000 actions, or until you delete it or your account.</td></tr>
-          <tr><td data-label="Data">Notification history for chosen apps</td><td data-label="Where">Your phone</td><td data-label="Kept for">The current day, at most 400 notifications, swept when used.</td></tr>
-          <tr><td data-label="Data">Account record (ID, name, email, picture link)</td><td data-label="Where">HOTIANA identity service</td><td data-label="Kept for">Until account deletion. Name, email and picture link are removed at once when deletion is processed.</td></tr>
-          <tr><td data-label="Data">Sign-in sessions and enrolled devices</td><td data-label="Where">HOTIANA identity service</td><td data-label="Kept for">A session ends 30 days after its last renewal. Enrolled phones, TVs and computers stay until you remove them or delete your account. Sign-in method history is kept 90 days.</td></tr>
-          <tr><td data-label="Data">Connected-AI access</td><td data-label="Where">HOTIANA identity service</td><td data-label="Kept for">30 days from its last renewal, or until revoked. The record is deleted 30 days after it ends.</td></tr>
-          <tr><td data-label="Data">Bridge requests and results</td><td data-label="Where">HOTIANA relay</td><td data-label="Kept for">Not stored. Finished-action receipts remain in memory only while your phone stays connected, for at most 24 hours.</td></tr>
-          <tr><td data-label="Data">AI reply reports</td><td data-label="Where">HOTIANA identity service</td><td data-label="Kept for">30 days, then deleted automatically.</td></tr>
-          <tr><td data-label="Data">Service logs (request metadata, including IP address)</td><td data-label="Where">Google Cloud Logging</td><td data-label="Kept for">30 days.</td></tr>
-          <tr><td data-label="Data">Abuse-prevention counters (one-way codes of an IP address, installation, session or account)</td><td data-label="Where">HOTIANA identity service</td><td data-label="Kept for">At most 24 hours.</td></tr>
-          <tr><td data-label="Data">Retired installation code</td><td data-label="Where">HOTIANA identity service</td><td data-label="Kept for">2 years after account deletion; a one-way code with no name, email or account attached, to prevent reuse of a deleted account's installation.</td></tr>
-          <tr><td data-label="Data">Backups of the identity database</td><td data-label="Where">Google Cloud, Toronto</td><td data-label="Kept for">Encrypted daily backups: 30 days. Point-in-time recovery: 7 days. Deleted data leaves backups when they expire.</td></tr>
-          <tr><td data-label="Data">Phone notifications, text and files sent to your computer</td><td data-label="Where">Your computer</td><td data-label="Kept for">Notifications: in memory only, at most 60 per phone, up to 6 hours. Text: 2 minutes. Files: until you delete them.</td></tr>
-          <tr><td data-label="Data">Data sent to AI, voice, web-answer, weather, media, news or connected services</td><td data-label="Where">That provider</td><td data-label="Kept for">Under that provider's policy.</td></tr>
-        </tbody>
-      </table></div>
-    </section>
-
-    <section>
-      <h2>Deleting your data</h2>
-      <ul>
-        <li><strong>In the app:</strong> <strong>Settings &rsaquo; Account &amp; connections &rsaquo; Account &rsaquo; Delete my HOTIANA account and data</strong>. After a fresh sign-in confirmation, we revoke every connected AI and enrolled device, remove your name, email and picture link at once, and clear HOTIANA's data on this phone once the server confirms. Remaining account records are purged within 7 days and leave backups within 30 days after that. We keep only the one-way installation code described above for 2 years. Signing in again starts a new, empty account.</li>
-        <li><strong>On the web:</strong> open <a href="https://hotiana-identity-166068262140.northamerica-northeast2.run.app/account/delete">HOTIANA's account deletion page</a>, sign in with the Google account you use with HOTIANA, and confirm. The account is deleted the same way as in the app; it cannot erase data on your phone.</li>
-        <li><strong>By email:</strong> email <a href="mailto:privacy@hotiana.ca">privacy@hotiana.ca</a> from the email address on your HOTIANA account and ask us to delete it. We confirm the request and delete the account and its data the same way within 30 days; the data then leaves backups within 30 days after that. See the <a href="/delete-account/">account deletion page</a> for every route and its details.</li>
-        <li><strong>On your phone only:</strong> you can ask HOTIANA to forget individual facts, remove documents from the documents shelf, and forget people added from contacts. To erase everything local without deleting your account, use Android Settings &rsaquo; Apps &rsaquo; HOTIANA &rsaquo; Storage &rsaquo; Clear storage, or uninstall. The vault is excluded from backups, so this removes it permanently.</li>
-        <li><strong>Signing out or disconnecting</strong> stops future use but does not by itself delete server records. You can revoke one AI in <strong>Settings &rsaquo; Account &amp; connections &rsaquo; Connected services &rsaquo; Assistants with access</strong>.</li>
-        <li>Data released to an outside AI or other provider, or sent to your own computer, must be deleted there.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>No sync, no sale, no ads</h2>
-      <p>HOTIANA does not sync your vault or conversations to any cloud. We do not sell personal data and do not use it for advertising or ad tracking.</p>
-    </section>
-
-    <section>
-      <h2>Children</h2>
-      <p>HOTIANA is for people aged 18 and over. It is not directed at children.</p>
-    </section>
-
-    <section>
-      <h2>Changes</h2>
-      <p>If we change what the app collects or shares, for example when a hidden feature is turned on, we will update this policy and its date before the change ships, and ask for consent in the app where required.</p>
-    </section>
-
-    <section>
-      <h2>Contact</h2>
-      <p>16834981 Canada Inc. &mdash; <a href="mailto:privacy@hotiana.ca">privacy@hotiana.ca</a>. Website: <a href="/">hotiana.ca</a>.</p>
-    </section>
-  <div id="hotiana-tv" aria-label="HOTIANA TV privacy"><section><h2>HOTIANA TV privacy</h2><p class="muted">Effective <time datetime="2026-12-11">11 December 2026</time>.</p><p>This notice applies to HOTIANA TV for Android TV and Google TV (net.hotiana.tv), published by 16834981 Canada Inc. You can use core local features without linking a HOTIANA account.</p></section>
+<section><h1>Hotiana Privacy Policy</h1><p><a href="#hotiana-tv">Hotiana TV privacy</a></p>
+<p>Last updated: 12 December 2026</p>
+<p>This policy explains how the Hotiana app for Android (package net.hotiana.companion, "Hotiana") handles your information. Hotiana is published on Google Play by 16834981 Canada Inc., a Canadian corporation ("we", "us"). We are the controller of the personal information described here.</p>
+<p>Contact for privacy questions, requests and complaints: support@hotiana.ai
+Postal address: 16834981 Canada Inc., 6979 Lisanne Court, Mississauga, Ontario L5N 6Z7, Canada
+Our privacy officer can be reached at the same address.</p>
+<p>Hotiana is in public beta. Some features described in our other materials are not part of this version. This policy describes this version.</p>
+</section>
+<section><h2>The short version</h2>
+<ul>
+<li>Most of what Hotiana does happens on your phone and stays there.</li>
+<li>Some information leaves your phone only when you use a feature that needs it: signing in, cloud voice, your own AI, connecting an outside AI, your own computer, maps and weather, search, reporting an assistant reply, and services you connect yourself. Each is listed below with who receives it.</li>
+<li>We do not sell your information, we do not use it for advertising, and Hotiana has no ads.</li>
+<li>You can delete your Hotiana account and its data in the app or without the app.</li>
+<li>Wherever you live, you can ask us to see, correct or delete your information (see "Your rights").</li>
+</ul>
+</section>
+<section><h2>What stays on your phone</h2>
+<ul>
+<li>Your vault (facts, documents and people you ask Hotiana to remember), settings, home screen layout, and sign-in and connection tokens (stored encrypted). The vault is excluded from Android backups.</li>
+<li>Messages and call history. If you make Hotiana your default SMS app, it reads your text messages (sender, text, time, attachments) to show them, receive new ones and send what you write. If you make Hotiana your default phone app, it reads your call history (number, date, duration, type) to show recent calls and let you call back. If Hotiana is your default assistant app, it can send a text you dictate and confirm; it does not read your messages in that role. Hotiana stops using these permissions when another app becomes the default. Message text is not sent to us or to any AI.</li>
+<li>Notifications, if you give Hotiana notification access: app, sender, title, text and actions, to show, read aloud, dismiss or reply. Notification titles and text are not sent to us or to any AI.</li>
+<li>Contacts, calendar, photos and music, when you allow them, to show and use them in Hotiana.</li>
+<li>Crash and problem reports are not sent anywhere in this version.</li>
+</ul>
+</section>
+<section><h2>Cloud voice (optional)</h2>
+<p>When you start a cloud voice conversation, your voice and the conversation go to ElevenLabs, our voice provider, so it can understand you and answer. If you ask about your contacts, calls, calendar or location, the details needed to answer can go too. Message text and notification titles and text stay on the phone. Hotiana shows this on screen before your first cloud conversation and while one is running. ElevenLabs processes this for us under its data processing terms and keeps conversation transcripts for 30 days; it does not store the audio. On-phone voice is also available; in that mode nothing leaves the phone.</p>
+</section>
+<section><h2>Your own AI (optional)</h2>
+<p>If you add your own key for an AI provider (Anthropic Claude, OpenAI or OpenRouter), your words, the list of Hotiana's tools and their results go to that provider on your own account and under its policy. The key is stored encrypted on your phone and sent only to that provider. Message text and notification titles and text are not sent.</p>
+</section>
+<section><h2>Reporting an assistant reply</h2>
+<p>"Report this reply" shows exactly what will be sent: the reply, the reason you pick and the app version. Only if you confirm and unlock your phone again does Hotiana send it to our private review queue, hosted on Google Cloud in Toronto, Canada. Reports are deleted after 30 days.</p>
+</section>
+<section><h2>Signing in (optional)</h2>
+<p>You can use Hotiana without an account. If you sign in with Google, Hotiana sends our identity service a one-time Google sign-in token, a random installation ID and the app type. We keep your account ID, name, email address and profile picture link. When you enrol your phone to connect an outside AI or your computer, Hotiana also sends a device public key, a device name and the app version. Our identity service runs on Google Cloud in Toronto, Canada, over HTTPS. Google handles Google sign-in under its own privacy policy.</p>
+</section>
+<section><h2>Connecting an outside AI (optional)</h2>
+<p>If you connect an AI such as Claude, ChatGPT or Gemini, that AI can ask your phone to do things from Hotiana's published list (for example check the battery or open a page). Your phone keeps a connection to our relay on Google Cloud Run in Toronto, Canada, which passes each request and result between your phone and that AI over TLS. What passes through: account and device identifiers, authorisation tokens, the request and its result. The relay keeps only a short receipt that an action ran, for 24 hours (15 minutes for TV actions), so an action does not run twice. The AI provider you connected keeps the results under its own policy. If you turn on "Keep connected", Hotiana keeps this connection open in the background with a notification you can turn off.</p>
+</section>
+<section><h2>Your own computer (optional)</h2>
+<p>If you pair Hotiana with your own computer using Hotiana Desk, the files and text you send, your clipboard when you tap to send it, and, if you turn on "Find this phone", whether the phone is ringing, its battery level and (if you allow it) its location travel between your phone and your computer over an authenticated, encrypted connection. Location is shared only while you are using Hotiana; Hotiana does not use background location. If you turn on notifications for your computer, it receives the app name and time of new notifications from the apps you choose, and, if you also turn on previews, the sender or title and a short excerpt. Turning previews off hides that text. One-time codes and private notifications are never sent.</p>
+</section>
+<section><h2>Maps, weather and look-ups</h2>
+<ul>
+<li>Maps and navigation: your search words, a "near" point rounded to about 1 km, and your route go to Mapbox to return places and routes. Mapbox also collects map usage data, including location, for its own purposes unless you turn off "Share anonymous map usage with Mapbox" in Hotiana's Maps settings. See Mapbox's privacy policy. Hotiana's own map loads tiles from OpenFreeMap, which sees the map area you view and your IP address.</li>
+<li>Weather: your location rounded to about 1 km goes to Open-Meteo or MET Norway.</li>
+<li>Search: web search words go to DuckDuckGo; general questions may send search words to Wikipedia; radio search goes to radio-browser.info. Voice and model packs download from Hugging Face; nothing about you is sent. Channels you play on YouTube play through YouTube under Google's policy.</li>
+</ul>
+</section>
+<section><h2>Services you connect yourself</h2>
+<p>You can connect online services such as Google Drive, OneDrive, Dropbox, SmartThings, Telegram or other MCP services. Hotiana shows which service it will connect to before you sign in. Information goes only to that service, for what you ask, under that service's policy. Disconnecting deletes the token on your phone.</p>
+</section>
+<section><h2>Google Play services</h2>
+<p>Hotiana uses Google Play services for sign-in, app updates, asset downloads and Android Auto. Hotiana does not use push messaging, advertising IDs or analytics in this version.</p>
+</section>
+<section><h2>Permissions</h2>
+<p>Android asks before Hotiana uses: microphone (only during a conversation or recording you start), location (maps, weather, navigation and Find this phone, only while you use them), contacts, calendar, phone and SMS (only as your default phone or SMS app), music and media, camera (when you take a photo), notifications, notification access, usage access (to suggest your most-used apps), display over other apps (so the incoming-call screen can appear), and full-screen notifications (incoming calls, alarms and timers). Each is optional and you can revoke it in Android settings.</p>
+</section>
+<section><h2>Screen lock (optional device administrator)</h2>
+<p>If you allow it, Hotiana uses Android's device administrator permission only to lock the screen when you ask. It cannot read, wipe or change anything. You can remove it in Android Settings &gt; Security &gt; Device admin apps.</p>
+</section>
+<section><h2>Accessibility</h2>
+<p>Hotiana does not include an accessibility service and does not read or control other apps' screens.</p>
+</section>
+<section><h2>Why we use your information (legal bases)</h2>
+<p>For people in the European Economic Area, the United Kingdom and other places with similar laws:
+- To provide the features you choose (sign-in, cloud voice, connecting an AI or your computer, maps, weather, search, reports): performance of our agreement with you.
+- Microphone, location, cloud voice and other optional features you turn on: your consent, which you can withdraw at any time by turning the feature off.
+- Short security records and relay receipts that protect the service from abuse and stop actions running twice: our legitimate interest in keeping Hotiana safe.
+- Anything we must keep by law: legal obligation.</p>
+</section>
+<section><h2>Where your information is processed</h2>
+<p>Our services run on Google Cloud in Toronto, Canada. The European Commission and the United Kingdom recognise Canada as providing adequate protection for commercial organisations. Some providers named above (for example Mapbox, ElevenLabs, OpenAI, Anthropic) may process information in the United States or other countries. For ElevenLabs, which works for us, we rely on its data processing terms, including standard contractual clauses where required. Providers you choose and connect yourself handle your information under their own terms.</p>
+</section>
+<section><h2>How long information is kept</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Information</th>
+<th>Where</th>
+<th>Kept for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Information">Vault, messages view, settings, tokens</td>
+<td data-label="Where">Your phone</td>
+<td data-label="Kept for">Until you delete them, clear storage or uninstall</td>
+</tr>
+<tr>
+<td data-label="Information">Account record (ID, name, email, picture link) and enrolled devices</td>
+<td data-label="Where">Our identity service</td>
+<td data-label="Kept for">Until you delete your account, then up to 7 days for recovery before permanent removal</td>
+</tr>
+<tr>
+<td data-label="Information">Relay receipts</td>
+<td data-label="Where">Our relay</td>
+<td data-label="Kept for">24 hours (TV actions: 15 minutes)</td>
+</tr>
+<tr>
+<td data-label="Information">Server security and access logs</td>
+<td data-label="Where">Google Cloud</td>
+<td data-label="Kept for">30 days</td>
+</tr>
+<tr>
+<td data-label="Information">Reported replies</td>
+<td data-label="Where">Our review queue</td>
+<td data-label="Kept for">30 days</td>
+</tr>
+<tr>
+<td data-label="Information">Cloud voice transcripts (audio is not stored)</td>
+<td data-label="Where">ElevenLabs</td>
+<td data-label="Kept for">30 days</td>
+</tr>
+<tr>
+<td data-label="Information">Backups of our databases</td>
+<td data-label="Where">Google Cloud</td>
+<td data-label="Kept for">Deleted data can remain in point-in-time recovery for up to 7 days and in daily backups for up to 30 days</td>
+</tr>
+<tr>
+<td data-label="Information">Information sent to providers you chose</td>
+<td data-label="Where">That provider</td>
+<td data-label="Kept for">Under its policy</td>
+</tr>
+</tbody>
+</table></div>
+</section>
+<section><h2>Deleting your account and data</h2>
+<ul>
+<li>In the app: Settings &gt; Account &amp; connections &gt; Account &gt; "Delete my Hotiana account and data", then confirm and unlock. This deletes your account, sessions and enrolled devices, and the account's data on this phone. You can also ask the assistant to "delete my Hotiana account"; it opens the same screen.</li>
+<li>Without the app: use https://hotiana.ca/delete-account/ or email support@hotiana.ai from the address you sign in with, with the subject "Delete my Hotiana account". We confirm it is you, then delete the account within 30 days.</li>
+<li>Information you sent to an outside AI or service you connected must be deleted with that provider.</li>
+<li>Deleting your Hotiana account does not delete your Google account.</li>
+</ul>
+</section>
+<section><h2>Your rights</h2>
+<p>Wherever you live, you can ask us to:
+- tell you what personal information we hold about you and give you a copy (in a portable format where the law provides it);
+- correct it;
+- delete it;
+- stop or limit using it, or object to how we use it;
+- withdraw any consent you gave (this does not affect what was done before).
+Email support@hotiana.ai. We answer within 30 days (one month in the EEA and UK) and may need to confirm it is you. We do not charge for this.
+If you are not satisfied, you can complain to your local data protection authority: in the EEA, the authority in your country; in the UK, the Information Commissioner's Office (ico.org.uk); in Canada, the Office of the Privacy Commissioner of Canada (priv.gc.ca) or, in Quebec, the Commission d'accès à l'information. We would like the chance to help first.</p>
+</section>
+<section><h2>Security</h2>
+<p>Hotiana talks to our services over HTTPS/TLS. Tokens and keys are stored encrypted on the phone. The optional Local AI feature sends your prompt to a server you set up yourself; if you give it a plain HTTP address on your own network, that request is not encrypted by the app, so use HTTPS or an encrypted private network. No system is perfectly secure; if a breach puts your information at risk, we will tell you and the authorities as the law requires.</p>
+</section>
+<section><h2>Children</h2>
+<p>Hotiana is for people aged 18 and over. It is not directed at children and we do not knowingly collect information from children. If you believe a child has given us information, email support@hotiana.ai and we will delete it.</p>
+</section>
+<section><h2>Changes</h2>
+<p>If we change what Hotiana collects or shares, we update this policy and its date before the change ships, and ask in the app where the law requires.</p></section>
+  <div id="hotiana-tv" aria-label="Hotiana TV privacy"><section><h2>Hotiana TV privacy</h2><p class="muted">Effective <time datetime="2026-12-11">11 December 2026</time>.</p><p>This notice applies to Hotiana TV for Android TV and Google TV (net.hotiana.tv), published by 16834981 Canada Inc. You can use core local features without linking a Hotiana account.</p></section>
 <section><h2>Local use and optional permissions</h2><p>TV keeps settings, app arrangements and supported resume information on the TV. It can list compatible installed apps so you can open or arrange them. If you grant Android notification access, TV can use available media-session information such as the title and playback state to show and control supported media. If you start voice input, microphone audio is used for speech recognition. Voice support depends on your TV and its Android recognition service. If that service handles speech online, its privacy practices apply. You can turn optional permissions off in Android Settings.</p></section>
 <section><h2>Linking and controlling a TV</h2><p>When you choose to link a TV, HOTIANA’s account and relay services use the account and device identifiers, pairing and session information, and the name you give the TV to establish and maintain the link. If you allow remote control, the relay can pass authorized requests and results between the TV and a connected device or service. This can include a command, entered text, an app or media selection, and the current device or playback state, depending on what you share. If you choose to share supported household information with a linked TV, only share material you are authorized to show on that screen. A connected service handles information you choose to share with it under its own policy. The linked service may reconnect after the TV restarts.</p></section>
 <section><h2>Weather, media and third parties</h2><p>If you set a town or use weather, the weather provider receives the city search or forecast coordinates and ordinary connection information such as the network IP address. The current implementation uses Open-Meteo. When you open a video, website, stream, or installed provider app, that service receives the information necessary to deliver what you requested and applies its own terms and privacy policy. Google Play and Android provide installation, updates and system services under their own settings and policies.</p></section>
 <section><h2>Keeping and removing information</h2><p>Local settings and caches are kept on the TV until they are cleared or the app is removed, subject to Android’s handling of storage. Account and device information is used to operate the linked experience. The service may keep security and delivery records, including connection metadata and short-lived request information used for delivery or retries. Retention depends on the type of record, the reason it is held and any applicable legal requirements. Read the <a href="https://hotiana.ca/delete-account/#hotiana-tv">TV data removal instructions</a> to unlink, clear local data or request removal of your account information.</p></section>
-<section><h2>Contact and choices</h2><p>You can choose whether to link your TV, allow supported controls or grant optional permissions. For access, correction, deletion or questions about HOTIANA TV privacy, contact <a href="mailto:privacy@hotiana.ai">privacy@hotiana.ai</a>. For product help, contact <a href="mailto:support@hotiana.ai">support@hotiana.ai</a>.</p></section></div>
+<section><h2>Contact and choices</h2><p>You can choose whether to link your TV, allow supported controls or grant optional permissions. For access, correction, deletion or questions about Hotiana TV privacy, contact <a href="mailto:support@hotiana.ai">support@hotiana.ai</a>. For product help, contact <a href="mailto:support@hotiana.ai">support@hotiana.ai</a>.</p></section></div>
   </main>
   <footer>
     <div class="footer-links"><a href="/privacy/" aria-current="page">Privacy policy</a><a href="/delete-account/">Delete your account</a><a href="/support/">Support</a></div>
-    <span>HOTIANA is made by 16834981 Canada Inc.</span>
-    <span>Privacy: <a href="mailto:privacy@hotiana.ca">privacy@hotiana.ca</a></span>
+    <span>Hotiana is made by 16834981 Canada Inc.</span>
+    <span>Privacy: <a href="mailto:support@hotiana.ai">support@hotiana.ai</a></span>
   </footer>
 </div>
 </body>
